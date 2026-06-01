@@ -1,0 +1,11 @@
+# Hojas de cálculo y datos originales de trabajo (locales)
+Datos evaluaciones.xlsx
+
+# Archivos temporales y del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Carpetas de configuración de editores de código (opcional)
+.vscode/
+.idea/
